@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brand Guide — All Nations Baptist Church</title>
+  <meta name="description" content="Official brand guide for All Nations Baptist Church. Logo usage, color palette, typography, and design standards.">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* Brand Guide–specific styles */
+    .bg-page { background: #F0F2F8; }
+
+    .bg-swatch {
+      border-radius: var(--radius-lg);
+      padding: 2.5rem 1.75rem 1.5rem;
+      color: white;
+      min-height: 160px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      box-shadow: var(--shadow);
+    }
+
+    .swatch-name   { font-weight: 700; font-size: 1rem; margin-bottom: .15rem; }
+    .swatch-hex    { font-size: .82rem; opacity: .75; font-family: monospace; }
+    .swatch-use    { font-size: .75rem; opacity: .6; margin-top: .35rem; }
+
+    .logo-variant {
+      background: white;
+      border: 1.5px solid var(--gray-light);
+      border-radius: var(--radius-lg);
+      padding: 3rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    .logo-variant.dark-bg {
+      background: var(--navy);
+      border-color: transparent;
+    }
+
+    .logo-variant-label {
+      font-size: .75rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--gray-mid);
+      text-align: center;
+    }
+
+    .logo-variant.dark-bg .logo-variant-label {
+      color: rgba(255,255,255,.4);
+    }
+
+    .type-sample {
+      padding: 1.75rem;
+      background: white;
+      border-radius: var(--radius);
+      border: 1.5px solid var(--gray-light);
+    }
+
+    .type-name {
+      font-size: .72rem;
+      font-weight: 700;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--gray-mid);
+      margin-bottom: .75rem;
+    }
+
+    .do-dont-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.25rem;
+    }
+
+    .do-card, .dont-card {
+      border-radius: var(--radius);
+      padding: 1.5rem;
+    }
+
+    .do-card   { background: #f0fdf4; border: 1.5px solid #86efac; }
+    .dont-card { background: #fff1f2; border: 1.5px solid #fda4af; }
+
+    .do-card h4   { color: #166534; font-size: .9rem; margin-bottom: .5rem; }
+    .dont-card h4 { color: #9f1239; font-size: .9rem; margin-bottom: .5rem; }
+
+    .do-card ul, .dont-card ul {
+      list-style: none; padding: 0;
+      display: flex; flex-direction: column; gap: .4rem;
+    }
+
+    .do-card li   { font-size: .87rem; color: #14532d; padding-left: 1.25rem; position: relative; }
+    .dont-card li { font-size: .87rem; color: #881337; padding-left: 1.25rem; position: relative; }
+
+    .do-card li::before   { content: "✓"; position: absolute; left: 0; font-weight: 700; }
+    .dont-card li::before { content: "✗"; position: absolute; left: 0; font-weight: 700; }
+
+    .bg-rule {
+      padding: 2.5rem;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow);
+    }
+
+    .brand-section {
+      background: white;
+      border-radius: var(--radius-lg);
+      padding: 3rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 2px 12px rgba(27,45,107,.07);
+    }
+
+    .brand-section-title {
+      font-size: 1.4rem;
+      color: var(--navy);
+      margin-bottom: .5rem;
+      padding-bottom: 1rem;
+      border-bottom: 2px solid var(--gray-light);
+      margin-bottom: 2rem;
+    }
+
+    .clearance-demo {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px dashed var(--sky);
+      padding: 2rem;
+      border-radius: var(--radius);
+    }
+
+    @media (max-width: 640px) {
+      .do-dont-grid { grid-template-columns: 1fr; }
+      .brand-section { padding: 1.75rem; }
+    }
+  </style>
+</head>
+<body class="bg-page">
+
+  <!-- Navigation -->
+  <nav class="nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand">
+        <img src="assets/logo.svg" alt="All Nations Baptist Church logo" class="nav-logo">
+        <div class="nav-brand-text">
+          <span class="nav-brand-name">All Nations Baptist Church</span>
+          <span class="nav-brand-sub">Philadelphia, PA</span>
+        </div>
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="sermons.html">Sermons</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <a href="contact.html" class="btn btn-primary nav-cta">Plan a Visit</a>
+      <button class="nav-hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="page-header">
+    <div class="page-header-inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="sep">›</span>
+        <span aria-current="page">Brand Guide</span>
+      </nav>
+      <h1>Brand Guide</h1>
+      <p>Official visual identity standards for All Nations Baptist Church.</p>
+    </div>
+  </header>
+
+  <div class="section" style="padding-bottom:80px;">
+    <div class="section-inner" style="max-width:960px;">
+
+      <!-- ── Introduction ── -->
+      <div class="brand-section">
+        <h2 class="brand-section-title">Our Identity</h2>
+        <p style="color:var(--gray-dark); font-size:1rem; line-height:1.75; max-width:680px;">
+          The All Nations Baptist Church brand communicates <strong style="color:var(--navy);">unity, faith, and welcome</strong>. Our visual identity reflects a church that is rooted in the Gospel of Jesus Christ, open to every nation, and grounded in the Baptist tradition. Consistent use of these elements builds trust and recognition in our community.
+        </p>
+        <div style="display:flex; gap:1rem; margin-top:1.75rem; flex-wrap:wrap;">
+          <div style="background:var(--off-white); border-radius:var(--radius); padding:1rem 1.5rem; text-align:center; min-width:160px;">
+            <div style="font-family:var(--font-serif); font-size:1.1rem; color:var(--navy); font-weight:700;">All Nations</div>
+            <div style="font-size:.72rem; color:var(--gray-mid); letter-spacing:.1em; text-transform:uppercase; margin-top:.25rem;">Church Name</div>
+          </div>
+          <div style="background:var(--off-white); border-radius:var(--radius); padding:1rem 1.5rem; text-align:center; min-width:200px;">
+            <div style="font-family:var(--font-serif); font-size:.95rem; color:var(--navy); font-weight:700; font-style:italic;">A church where it's about<br>CHRIST not color</div>
+            <div style="font-size:.72rem; color:var(--gray-mid); letter-spacing:.1em; text-transform:uppercase; margin-top:.25rem;">Tagline</div>
+          </div>
+          <div style="background:var(--off-white); border-radius:var(--radius); padding:1rem 1.5rem; text-align:center; min-width:160px;">
+            <div style="font-size:.9rem; color:var(--gray-dark);">Philadelphia, PA<br>Est. 2025</div>
+            <div style="font-size:.72rem; color:var(--gray-mid); letter-spacing:.1em; text-transform:uppercase; margin-top:.25rem;">Location</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── Logo ── -->
+      <div class="brand-section">
+        <h2 class="brand-section-title">Logo</h2>
+
+        <p style="color:var(--gray-dark); margin-bottom:2rem; font-size:.95rem;">
+          The logo consists of three elements: the <strong>circular emblem</strong> (featuring the letters A and N with a prominent cross), the <strong>wordmark</strong> "ALL NATIONS", and the <strong>descriptor</strong> "BAPTIST CHURCH". Each element carries symbolic weight — the circle represents unity among all nations; the A and N represent the church's name; the red cross is the central and dominant symbol of our faith.
+        </p>
+
+        <!-- Logo variants -->
+        <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:1.5rem; margin-bottom:2.5rem;">
+
+          <div class="logo-variant">
+            <img src="assets/logo.svg" alt="Primary logo on white background" style="height:160px; width:auto;">
+            <div class="logo-variant-label">Primary — Light Background</div>
+          </div>
+
+          <div class="logo-variant dark-bg">
+            <img src="assets/logo.svg" alt="Logo on navy background" style="height:160px; width:auto; filter:brightness(0) invert(1);">
+            <div class="logo-variant-label">Reversed — Dark Background</div>
+          </div>
+
+          <div class="logo-variant" style="background:#F0F2F8;">
+            <img src="assets/logo.svg" alt="Logo emblem only" style="height:100px; width:auto;">
+            <div class="logo-variant-label">Emblem Only (Icon)</div>
+          </div>
+
+        </div>
+
+        <!-- Clear space -->
+        <h3 style="font-size:1rem; color:var(--navy); margin-bottom:.75rem;">Minimum Clear Space</h3>
+        <p style="font-size:.88rem; color:var(--gray-dark); margin-bottom:1.25rem;">Always maintain clear space equal to the height of the "A" letterform on all four sides of the logo.</p>
+        <div style="display:flex; justify-content:center; margin-bottom:2rem;">
+          <div class="clearance-demo">
+            <img src="assets/logo.svg" alt="Logo with clear space demonstration" style="height:120px; width:auto;">
+          </div>
+        </div>
+
+        <!-- Do / Don't -->
+        <h3 style="font-size:1rem; color:var(--navy); margin-bottom:1rem;">Logo Usage Rules</h3>
+        <div class="do-dont-grid">
+          <div class="do-card">
+            <h4>✅ Do</h4>
+            <ul>
+              <li>Use the full logo (emblem + wordmark) whenever space allows</li>
+              <li>Use the emblem alone at small sizes (app icons, favicons)</li>
+              <li>Place on white, navy, or solid light backgrounds</li>
+              <li>Maintain original color proportions</li>
+              <li>Use the SVG file for screen and vector applications</li>
+            </ul>
+          </div>
+          <div class="dont-card">
+            <h4>❌ Don't</h4>
+            <ul>
+              <li>Stretch or distort the logo proportions</li>
+              <li>Recolor individual logo elements</li>
+              <li>Place on busy photos or patterned backgrounds</li>
+              <li>Add drop shadows, outlines, or effects</li>
+              <li>Use a resolution below 72 DPI for screen</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── Colors ── -->
+      <div class="brand-section">
+        <h2 class="brand-section-title">Color Palette</h2>
+
+        <p style="color:var(--gray-dark); margin-bottom:2rem; font-size:.95rem;">
+          Our three primary brand colors each carry meaning. <strong style="color:#1B2D6B;">Navy</strong> represents authority, depth, and faithfulness. <strong style="color:#4BA3D9;">Sky Blue</strong> represents openness, unity, and the Spirit. <strong style="color:#CC2427;">Red</strong> represents the sacrifice of Christ and the urgency of the Gospel.
+        </p>
+
+        <!-- Primary colors -->
+        <h3 style="font-size:.85rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--gray-mid); margin-bottom:1rem;">Primary Colors</h3>
+        <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:1.25rem; margin-bottom:2rem;">
+
+          <div class="bg-swatch" style="background:#1B2D6B;">
+            <div class="swatch-name">Navy Blue</div>
+            <div class="swatch-hex">#1B2D6B</div>
+            <div class="swatch-use">Primary · Backgrounds · Text</div>
+          </div>
+
+          <div class="bg-swatch" style="background:#4BA3D9;">
+            <div class="swatch-name">Sky Blue</div>
+            <div class="swatch-hex">#4BA3D9</div>
+            <div class="swatch-use">Secondary · Accents · Highlights</div>
+          </div>
+
+          <div class="bg-swatch" style="background:#CC2427;">
+            <div class="swatch-name">Christ Red</div>
+            <div class="swatch-hex">#CC2427</div>
+            <div class="swatch-use">Accent · CTAs · Cross</div>
+          </div>
+
+        </div>
+
+        <!-- Secondary / neutral -->
+        <h3 style="font-size:.85rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--gray-mid); margin-bottom:1rem;">Supporting Colors</h3>
+        <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:1.25rem;">
+
+          <div class="bg-swatch" style="background:#FFFFFF; border:1.5px solid #E8ECF4;">
+            <div class="swatch-name" style="color:#1A1E2E;">White</div>
+            <div class="swatch-hex" style="color:#8591A8;">#FFFFFF</div>
+            <div class="swatch-use" style="color:#8591A8;">Backgrounds · Reversed text</div>
+          </div>
+
+          <div class="bg-swatch" style="background:#F4F6FB; border:1.5px solid #E8ECF4;">
+            <div class="swatch-name" style="color:#1A1E2E;">Off-White</div>
+            <div class="swatch-hex" style="color:#8591A8;">#F4F6FB</div>
+            <div class="swatch-use" style="color:#8591A8;">Section backgrounds</div>
+          </div>
+
+          <div class="bg-swatch" style="background:#3A4560;">
+            <div class="swatch-name">Slate</div>
+            <div class="swatch-hex">#3A4560</div>
+            <div class="swatch-use">Body text · Subheadings</div>
+          </div>
+
+          <div class="bg-swatch" style="background:#0E1A40;">
+            <div class="swatch-name">Deep Navy</div>
+            <div class="swatch-hex">#0E1A40</div>
+            <div class="swatch-use">Footer · Overlays</div>
+          </div>
+
+        </div>
+
+        <!-- Color Usage Rules -->
+        <div style="margin-top:2rem; padding:1.5rem; background:var(--off-white); border-radius:var(--radius); border-left:4px solid var(--sky);">
+          <h4 style="color:var(--navy); margin-bottom:.75rem; font-size:.95rem;">Accessible Color Combinations</h4>
+          <div style="display:flex; gap:1rem; flex-wrap:wrap;">
+            <div style="display:flex; align-items:center; gap:.75rem; font-size:.88rem;">
+              <div style="background:#1B2D6B; color:white; padding:.35rem .75rem; border-radius:4px; font-size:.82rem;">White on Navy ✓</div>
+              <span style="color:var(--gray-dark);">WCAG AA</span>
+            </div>
+            <div style="display:flex; align-items:center; gap:.75rem; font-size:.88rem;">
+              <div style="background:#CC2427; color:white; padding:.35rem .75rem; border-radius:4px; font-size:.82rem;">White on Red ✓</div>
+              <span style="color:var(--gray-dark);">WCAG AA</span>
+            </div>
+            <div style="display:flex; align-items:center; gap:.75rem; font-size:.88rem;">
+              <div style="background:#1B2D6B; color:#7FCAF0; padding:.35rem .75rem; border-radius:4px; font-size:.82rem;">Sky on Navy ✓</div>
+              <span style="color:var(--gray-dark);">Decorative</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── Typography ── -->
+      <div class="brand-section">
+        <h2 class="brand-section-title">Typography</h2>
+
+        <p style="color:var(--gray-dark); margin-bottom:2rem; font-size:.95rem;">
+          We use two typefaces: a <strong>serif</strong> for headings (trustworthy, authoritative, rooted in tradition) and a <strong>sans-serif</strong> system stack for body copy (clean, accessible, modern).
+        </p>
+
+        <div style="display:grid; gap:1.5rem;">
+
+          <!-- Serif heading -->
+          <div class="type-sample">
+            <div class="type-name">Heading Typeface — Georgia (Serif)</div>
+            <div style="font-family:Georgia,'Times New Roman',serif; font-size:2.5rem; font-weight:700; color:var(--navy); line-height:1.15; margin-bottom:.5rem;">
+              All Nations Baptist Church
+            </div>
+            <div style="font-family:Georgia,'Times New Roman',serif; font-size:1.5rem; color:var(--navy); line-height:1.3; margin-bottom:.75rem;">
+              A church where it's about CHRIST not color
+            </div>
+            <div style="font-size:.8rem; color:var(--gray-mid);">Use for: H1, H2, H3, pull quotes, scripture references</div>
+            <div style="margin-top:1rem; padding:.75rem; background:var(--off-white); border-radius:var(--radius); font-size:.85rem; color:var(--gray-dark); font-family:monospace;">
+              font-family: Georgia, 'Times New Roman', serif;
+            </div>
+          </div>
+
+          <!-- Sans body -->
+          <div class="type-sample">
+            <div class="type-name">Body Typeface — System Sans-Serif</div>
+            <div style="font-size:1rem; color:var(--text); line-height:1.65; margin-bottom:.75rem;">
+              At All Nations Baptist Church, we believe the Gospel has no borders and no color lines. We are a diverse, Spirit-filled congregation rooted in the Baptist tradition and committed to making disciples in Philadelphia and beyond.
+            </div>
+            <div style="font-size:.8rem; color:var(--gray-mid);">Use for: body copy, navigation, buttons, captions, UI labels</div>
+            <div style="margin-top:1rem; padding:.75rem; background:var(--off-white); border-radius:var(--radius); font-size:.85rem; color:var(--gray-dark); font-family:monospace;">
+              font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            </div>
+          </div>
+
+          <!-- Type scale -->
+          <div class="type-sample">
+            <div class="type-name">Type Scale</div>
+            <div style="display:flex; flex-direction:column; gap:.75rem;">
+              <div style="display:flex; align-items:baseline; gap:1.5rem; flex-wrap:wrap;">
+                <span style="font-family:Georgia,serif; font-size:2.4rem; font-weight:700; color:var(--navy);">Display</span>
+                <code style="font-size:.78rem; color:var(--gray-mid);">clamp(2.4rem, 5vw, 4.2rem) · bold · serif</code>
+              </div>
+              <div style="display:flex; align-items:baseline; gap:1.5rem; flex-wrap:wrap;">
+                <span style="font-family:Georgia,serif; font-size:2rem; font-weight:700; color:var(--navy);">Heading 1</span>
+                <code style="font-size:.78rem; color:var(--gray-mid);">clamp(1.8rem, 4vw, 2.6rem) · bold · serif</code>
+              </div>
+              <div style="display:flex; align-items:baseline; gap:1.5rem; flex-wrap:wrap;">
+                <span style="font-family:Georgia,serif; font-size:1.4rem; font-weight:600; color:var(--navy);">Heading 2</span>
+                <code style="font-size:.78rem; color:var(--gray-mid);">1.4rem · semibold · serif</code>
+              </div>
+              <div style="display:flex; align-items:baseline; gap:1.5rem; flex-wrap:wrap;">
+                <span style="font-size:1rem; color:var(--text);">Body text — regular weight, 1.65 line-height</span>
+                <code style="font-size:.78rem; color:var(--gray-mid);">1rem · regular · sans</code>
+              </div>
+              <div style="display:flex; align-items:baseline; gap:1.5rem; flex-wrap:wrap;">
+                <span style="font-size:.82rem; color:var(--gray-mid); letter-spacing:.1em; text-transform:uppercase; font-weight:700;">Section Label</span>
+                <code style="font-size:.78rem; color:var(--gray-mid);">.75rem · 700 · .15em tracking · uppercase</code>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ── Voice & Tone ── -->
+      <div class="brand-section">
+        <h2 class="brand-section-title">Voice &amp; Tone</h2>
+
+        <p style="color:var(--gray-dark); margin-bottom:2rem; font-size:.95rem;">
+          How we write reflects who we are. All Nations Baptist Church communicates with warmth, clarity, and conviction.
+        </p>
+
+        <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:1.25rem; margin-bottom:2rem;">
+          <div style="padding:1.5rem; background:var(--off-white); border-radius:var(--radius); border-top:3px solid var(--navy);">
+            <h4 style="color:var(--navy); font-size:.95rem; margin-bottom:.5rem;">Welcoming</h4>
+            <p style="font-size:.87rem; color:var(--gray-dark);">Everyone is worthy of love and a seat at the table. No visitor should ever feel like an outsider.</p>
+          </div>
+          <div style="padding:1.5rem; background:var(--off-white); border-radius:var(--radius); border-top:3px solid var(--sky);">
+            <h4 style="color:var(--navy); font-size:.95rem; margin-bottom:.5rem;">Rooted</h4>
+            <p style="font-size:.87rem; color:var(--gray-dark);">We speak with authority grounded in Scripture. Not preachy — confident, clear, and faithful to the Word.</p>
+          </div>
+          <div style="padding:1.5rem; background:var(--off-white); border-radius:var(--radius); border-top:3px solid var(--red);">
+            <h4 style="color:var(--navy); font-size:.95rem; margin-bottom:.5rem;">Urgent</h4>
+            <p style="font-size:.87rem; color:var(--gray-dark);">The Gospel is urgent good news. Our calls to action are direct — "Plan a Visit", "Join Us Sunday", "Come as you are."</p>
+          </div>
+          <div style="padding:1.5rem; background:var(--off-white); border-radius:var(--radius); border-top:3px solid var(--sky);">
+            <h4 style="color:var(--navy); font-size:.95rem; margin-bottom:.5rem;">Unified</h4>
+            <p style="font-size:.87rem; color:var(--gray-dark);">We speak as one body. Language is always inclusive — "we", "our", "all nations", never divisive.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── Background Treatments ── -->
+      <div class="brand-section">
+        <h2 class="brand-section-title">Background Treatments</h2>
+
+        <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:1.25rem;">
+
+          <div class="bg-rule" style="background:white; border:1.5px solid var(--gray-light);">
+            <div style="font-size:.72rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--gray-mid); margin-bottom:.75rem;">Light / Default</div>
+            <img src="assets/logo.svg" alt="Logo on white" style="height:80px; margin-bottom:1rem;">
+            <p style="font-size:.85rem; color:var(--gray-dark);">Use on white or off-white (#F4F6FB) backgrounds. Primary logo, navy or red text.</p>
+          </div>
+
+          <div class="bg-rule" style="background:var(--navy);">
+            <div style="font-size:.72rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:rgba(255,255,255,.45); margin-bottom:.75rem;">Navy Dark</div>
+            <img src="assets/logo.svg" alt="Logo on navy" style="height:80px; margin-bottom:1rem; filter:brightness(0) invert(1);">
+            <p style="font-size:.85rem; color:rgba(255,255,255,.7);">Use inverted (white) logo. White or sky-blue text. Used in hero sections and footers.</p>
+          </div>
+
+          <div class="bg-rule" style="background:linear-gradient(135deg,#1B2D6B 0%,#4BA3D9 100%);">
+            <div style="font-size:.72rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:rgba(255,255,255,.5); margin-bottom:.75rem;">Gradient</div>
+            <img src="assets/logo.svg" alt="Logo on gradient" style="height:80px; margin-bottom:1rem; filter:brightness(0) invert(1);">
+            <p style="font-size:.85rem; color:rgba(255,255,255,.8);">Navy-to-sky gradient for hero and event banners. Always use white text and logo.</p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ── Download Section ── -->
+      <div class="brand-section" style="text-align:center; background:var(--navy);">
+        <h2 style="font-family:var(--font-serif); color:white; margin-bottom:.75rem;">Brand Assets</h2>
+        <p style="color:rgba(255,255,255,.7); margin-bottom:2rem; font-size:.97rem;">Download official brand files for use in print, digital, and social media materials.</p>
+        <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+          <a href="assets/logo.svg" download="ANBC-Logo.svg" class="btn btn-outline">⬇ Download Logo SVG</a>
+          <a href="brand-guide.html" class="btn btn-primary">📄 View This Guide</a>
+        </div>
+        <p style="color:rgba(255,255,255,.4); font-size:.8rem; margin-top:1.5rem;">Contact the church office for print-ready files · 445-217-1107</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/logo.svg" alt="All Nations Baptist Church" class="footer-logo">
+          <div class="nav-brand-text">
+            <span class="nav-brand-name">All Nations Baptist Church</span>
+            <span class="nav-brand-sub">Philadelphia, PA</span>
+          </div>
+          <p class="footer-tagline">A church where it's about CHRIST not color. All nations, all people, one Lord.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="sermons.html">Sermons</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="brand-guide.html">Brand Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Service Times</h4>
+          <ul>
+            <li><a href="#">Sunday School — 1:15 PM</a></li>
+            <li><a href="#">Sunday Service — 2:15 PM</a></li>
+            <li><a href="#">Sunday Evening — 7:15 PM</a></li>
+            <li><a href="#">Thursday — 7:00 PM</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <address>
+            521 E. Godfrey Ave<br>
+            Philadelphia, PA 19120<br><br>
+            <a href="tel:4452171107">445-217-1107</a><br>
+            <a href="http://allnationsbaptistphilly.com">allnationsbaptistphilly.com</a>
+          </address>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 All Nations Baptist Church. All rights reserved.</span>
+        <span>Brand Guide v1.0 — May 2025</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
